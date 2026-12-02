@@ -1,0 +1,6 @@
+# Duskbrook local build outputs — never committed.
+out/
+out2/
+# Playwright scratch and editor files.
+node_modules/
+.DS_Store
